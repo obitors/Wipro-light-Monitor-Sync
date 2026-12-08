@@ -1,0 +1,18 @@
+[device]
+id = ""          # from `lightsync scan`
+ip = ""          # from `lightsync scan`
+local_key = ""   # see README, "Getting the local key"
+version = 3.5    # from `lightsync scan`
+
+[sync]
+monitor = 1            # see `lightsync monitors`
+fps = 20               # updates per second, at most
+mode = "vivid"         # "vivid" follows the colourful parts; "average" is the plain mean
+smoothing = 0.15       # seconds to fade to a new colour; 0 turns smoothing off
+saturation = 1.2       # above 1 makes colours punchier
+min_brightness = 0.2  # light level on a black screen (0 to 1)
+max_brightness = 1.0
+gamma = 0.5            # below 1 brightens dark and mid-level scenes
+threshold = 2.0        # ignore colour changes smaller than this (0 to 255)
+method = "colour"      # "colour", or "music" for the light's own fast-fade mode
+restore_on_exit = true # put the light back how it was when you stop

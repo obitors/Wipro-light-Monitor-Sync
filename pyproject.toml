@@ -1,0 +1,24 @@
+[project]
+name = "wipro-light-sync"
+version = "0.1.0"
+description = "Sync a Wipro (Tuya-based) Wi-Fi smart batten with the colours on your monitor"
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+    "tinytuya>=1.17",
+    "mss>=9.0",
+    "numpy>=1.26",
+    "pyside6-essentials>=6.12.1",
+]
+
+[dependency-groups]
+dev = ["pytest>=8"]
+
+# Run straight from the source folder instead of installing the project. An
+# editable install depends on a .pth file, and Python 3.13+ ignores .pth files
+# that macOS has flagged as hidden (see the note in start.sh).
+[tool.uv]
+package = false
+
+[tool.pytest.ini_options]
+pythonpath = ["."]

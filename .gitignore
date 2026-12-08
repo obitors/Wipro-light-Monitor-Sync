@@ -1,0 +1,11 @@
+config.toml
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+devices.json
+tinytuya.json
+snapshot.json
+tuya-raw.json
+.bootstrap/
+venv/
