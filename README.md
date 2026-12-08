@@ -204,5 +204,4 @@ Run the tests with `venv/bin/python -m pytest` after the first `./start.sh`.
 ## Disclaimer
 
 An independent hobby project, not affiliated with or endorsed by Wipro or
-Tuya. Product names belong to their owners. The screenshots use made-up device
-details.
+Tuya. Product names belong to their owners.
