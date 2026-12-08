@@ -41,8 +41,8 @@ This project uses that to drive the light from whatever is on screen.
 ## Quick start
 
 ```sh
-git clone https://github.com/<your-username>/wipro-light-sync.git
-cd wipro-light-sync
+git clone https://github.com/obitors/Wipro-light-Monitor-Sync.git
+cd Wipro-light-Monitor-Sync
 ./start.sh
 ```
 
